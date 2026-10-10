@@ -1,0 +1,265 @@
+test_row_index,objectid,title,true_style,predicted_style,predicted_class_score,is_correct
+0,42421,The Mounted Acrobats,Naive,Renaissance,0.3848351836204529,False
+1,72869,Banquet Piece with Mince Pie,Baroque,Baroque,0.8569766283035278,True
+2,195019,The Toilet,Realist,Realist,0.6302342414855957,True
+3,42450,Sophia Mead,Naive,Naive,0.3059549629688263,True
+4,165,"Interior of the Pantheon, Rome",Baroque,Naive,0.5565564632415771,False
+5,59892,Interior Scene,Naive,Naive,0.9861435294151306,True
+6,195698,Samuel McKenney,Realist,Realist,0.756725549697876,True
+7,440,"Madonna and Child with Saint Jerome, Saint Catherine of Alexandria, and Angels",Renaissance,Renaissance,0.9278672933578491,True
+8,90793,A Concert,Renaissance,Naive,0.739554226398468,False
+9,1185,Two Women at a Window,Baroque,Baroque,0.4906713664531708,True
+10,126145,Sunlight and Shadow: The Newbury Marshes,Realist,Realist,0.8001704812049866,True
+11,12156,The Despair of Cephalus,Renaissance,Renaissance,0.45415303111076355,True
+12,12130,The Last Supper,Baroque,Baroque,0.5885809063911438,True
+13,46428,Street in Venice,Impressionist,Impressionist,0.5201424360275269,True
+14,55783,Harriet Husson Carville (Mrs. James G. Carville),Realist,Impressionist,0.35741546750068665,False
+15,34162,"Robert Devereux, 2nd Earl of Essex",Baroque,Realist,0.3979763984680176,False
+16,46048,Head of a Woman,Renaissance,Renaissance,0.5594177842140198,True
+17,46146,Saint Jerome in the Wilderness,Renaissance,Renaissance,0.5099507570266724,True
+18,93665,Road to Calvary,Baroque,Baroque,0.7828742265701294,True
+19,129288,"Pavement, Cairo",Impressionist,Impressionist,0.2812997102737427,True
+20,46121,The Annunciation,Renaissance,Renaissance,0.6732162237167358,True
+21,1153,Horsemen and Herdsmen with Cattle,Baroque,Baroque,0.8750751614570618,True
+22,46517,Leconte de Lisle,Realist,Realist,0.4878498315811157,True
+23,41660,Chalice of Saint John the Evangelist [reverse],Renaissance,Realist,0.7433459758758545,False
+24,46570,Woman with a Fan,Impressionist,Impressionist,0.5158274173736572,True
+25,71,Edward VI as a Child,Renaissance,Renaissance,0.7681873440742493,True
+26,1232,Filippo Cattaneo,Baroque,Realist,0.47165805101394653,False
+27,234270,Cell Cross,Baroque,Realist,0.37498798966407776,False
+28,362,Madonna and Child,Renaissance,Renaissance,0.4934122860431671,True
+29,53126,La Bretonnerie in the Department of Indre,Realist,Baroque,0.48468056321144104,False
+30,53141,Peasants Celebrating Twelfth Night,Baroque,Baroque,0.4824058413505554,True
+31,42428,"Berks County Almshouse, 1895",Naive,Naive,0.9997491240501404,True
+32,228926,St. Lawrence,Renaissance,Renaissance,0.9807546138763428,True
+33,42485,Profile Portrait of a Man,Naive,Realist,0.5509167909622192,False
+34,137505,Christ Carrying the Cross,Baroque,Baroque,0.7802388072013855,True
+35,41620,Saint Benedict Orders Saint Maurus to the Rescue of Saint Placidus,Renaissance,Renaissance,0.9898906946182251,True
+36,46163,View of Munich,Baroque,Baroque,0.4680425226688385,True
+37,46684,Mademoiselle Sicot,Impressionist,Realist,0.3830752670764923,False
+38,112373,The Triumph of Galatea,Baroque,Baroque,0.5637136101722717,True
+39,433,Madonna and Child,Renaissance,Renaissance,0.9918121099472046,True
+40,164944,Strawberries and Cream,Realist,Realist,0.4864560067653656,True
+41,42446,Daughter,Naive,Naive,0.8461271524429321,True
+42,50255,Carlo and Ubaldo Resisting the Enchantments of Armida's Nymphs,Baroque,Renaissance,0.558752715587616,False
+43,45880,George W. Vanderbilt,Realist,Realist,0.760142982006073,True
+44,89681,View of the Louvre,Realist,Realist,0.7843644618988037,True
+45,71024,"Still Life with Fruit, Fish, and a Nest",Baroque,Baroque,0.749954879283905,True
+46,1183,Madonna and Child,Renaissance,Renaissance,0.8451017737388611,True
+47,33250,Archbishop Diomede Falconio,Realist,Baroque,0.4141254425048828,False
+48,96655,Still Life with Flowers and Fruit,Baroque,Baroque,0.815178394317627,True
+49,50298,Daniel in the Lions' Den,Baroque,Renaissance,0.8034290075302124,False
+50,46476,Simon Hayem,Realist,Impressionist,0.40864279866218567,False
+51,177550,Landscape,Realist,Impressionist,0.46841999888420105,False
+52,45955,The Westwood Children,Naive,Naive,0.7444292306900024,True
+53,405,Madonna and Child in a Landscape,Renaissance,Renaissance,0.9026422500610352,True
+54,497,Portrait of a Young Woman,Renaissance,Renaissance,0.6457949876785278,True
+55,45962,Five Children of the Budd Family,Naive,Naive,0.673764169216156,True
+56,42934,Abigail Smith Adams (Mrs. John Adams),Realist,Realist,0.5113672614097595,True
+57,1186,Portrait of a Lady,Renaissance,Renaissance,0.8913900852203369,True
+58,43685,Singerie: The Picnic,Baroque,Baroque,0.9296072721481323,True
+59,33752,Portrait of a Nobleman,Renaissance,Renaissance,0.9053406715393066,True
+60,52197,Hampton Court Green,Impressionist,Impressionist,0.799272894859314,True
+61,42407,Vermont Lawyer,Naive,Naive,0.4962920546531677,True
+62,66409,Woman Viewed from Behind (Visit to a Museum),Impressionist,Realist,0.5183713436126709,False
+63,46499,Mademoiselle de Fitz-James,Impressionist,Renaissance,0.34186291694641113,False
+64,54127,"Bay of New York, Sunset",Naive,Naive,0.9978252649307251,True
+65,42396,Crested Coat of Arms [reverse],Renaissance,Baroque,0.48791003227233887,False
+66,166501,A Light on the Sea,Realist,Realist,0.44837257266044617,True
+67,63264,The Martyrdom and Last Communion of Saint Lucy,Renaissance,Renaissance,0.5490277409553528,True
+68,46,The Annunciation,Renaissance,Renaissance,0.9726214408874512,True
+69,46500,Self-Portrait,Impressionist,Realist,0.41083410382270813,False
+70,59901,Girl with Reticule and Rose,Naive,Naive,0.8165411949157715,True
+71,59932,Bowl of Fruit,Naive,Naive,0.9971238970756531,True
+72,166463,The House of Representatives,Realist,Naive,0.950147807598114,False
+73,101776,Alexander and Bucephalus,Impressionist,Realist,0.5053296685218811,False
+74,42493,Imaginary Regatta of America's Cup Winners,Naive,Impressionist,0.4550725817680359,False
+75,46690,The Road in the Woods,Impressionist,Impressionist,0.9201242327690125,True
+76,194944,Apollo and Daphne,Impressionist,Renaissance,0.4017540216445923,False
+77,16,Profile Portrait of a Young Man,Renaissance,Renaissance,0.9125947952270508,True
+78,110278,The Blue Envelope,Realist,Realist,0.5079702734947205,True
+79,43436,Probably Annis Cook Holding an Apple,Naive,Naive,0.8485527038574219,True
+80,58,"Henry, Duke of Gloucester",Baroque,Baroque,0.4913170635700226,True
+81,52161,Washerwomen on the Beach of Etretat,Impressionist,Impressionist,0.7376056909561157,True
+82,42463,Boy in Blue,Naive,Naive,0.8135027885437012,True
+83,46118,The Small Crucifixion,Renaissance,Renaissance,0.9332970976829529,True
+84,55781,Flowers in a Classical Vase,Baroque,Baroque,0.7474538683891296,True
+85,105627,For the Track,Realist,Realist,0.7048394083976746,True
+86,52961,Samuel Eells,Naive,Naive,0.9873814582824707,True
+87,56747,Susanna Truax,Naive,Realist,0.30368244647979736,False
+88,309,Saint Jerome in the Wilderness,Renaissance,Renaissance,0.808696448802948,True
+89,92988,Nude,Impressionist,Impressionist,0.32448577880859375,True
+90,80803,Silvio with the Wounded Dorinda,Baroque,Baroque,0.4545610547065735,True
+91,195366,Ascagnes and Lucelle (The Music Lesson),Baroque,Realist,0.4408358931541443,False
+92,231682,"Low Tide, Sailboats Run Aground",Impressionist,Realist,0.5582064390182495,False
+93,166467,The Retrieve,Realist,Realist,0.6225959658622742,True
+94,118801,Still Life with Iris,Baroque,Baroque,0.7810102105140686,True
+95,42939,Ann Barry,Realist,Realist,0.3511689305305481,True
+96,41669,Christ in Limbo,Renaissance,Renaissance,0.9837177395820618,True
+97,46587,Portrait of a Young Girl,Realist,Realist,0.5337498784065247,True
+98,59928,Catalyntje Post,Naive,Naive,0.7978899478912354,True
+99,33747,Dutch Ships in a Lively Breeze,Baroque,Baroque,0.7397534251213074,True
+100,52222,Jeanne Samary,Impressionist,Impressionist,0.9819114804267883,True
+101,41700,Christ in Limbo,Renaissance,Renaissance,0.5494100451469421,True
+102,41667,Christ Carrying the Cross,Renaissance,Renaissance,0.9789864420890808,True
+103,46480,"On the Beach, Trouville",Impressionist,Impressionist,0.7166341543197632,True
+104,41679,Bishop Altobello Averoldo,Renaissance,Renaissance,0.9898691177368164,True
+105,166470,Margaret Stuyvesant Rutherfurd White (Mrs. Henry White),Impressionist,Realist,0.4671174883842468,False
+106,178141,Washington before Yorktown,Realist,Baroque,0.8107682466506958,False
+107,61246,Masked Ball at the Opera,Impressionist,Baroque,0.39677461981773376,False
+108,46132,Cathedral of Saint John at 's-Hertogenbosch,Baroque,Renaissance,0.5272834300994873,False
+109,118800,Still Life with Tulips,Baroque,Baroque,0.6174777150154114,True
+110,66421,View on the Outskirts of Caen,Realist,Impressionist,0.3586580455303192,False
+111,1169,Hut among Trees,Baroque,Baroque,0.8887239098548889,True
+112,256,Madonna and Child with Angels,Renaissance,Renaissance,0.9738735556602478,True
+113,42500,Coon Hunt,Naive,Baroque,0.8004834651947021,False
+114,35080,Nonchaloir (Repose),Impressionist,Realist,0.3415938913822174,False
+115,45891,The Annunciation,Renaissance,Renaissance,0.6364846229553223,True
+116,61374,The Bridge at Argenteuil,Impressionist,Impressionist,0.45402178168296814,True
+117,41688,The Death of Saint Anthony,Renaissance,Renaissance,0.7912273406982422,True
+118,406,Profile Portrait of a Boy,Renaissance,Renaissance,0.87361741065979,True
+119,94902,Scene from the Steeplechase: The Fallen Jockey,Impressionist,Realist,0.604023814201355,False
+120,95659,The Fall of Man,Baroque,Impressionist,0.32172948122024536,False
+121,118598,Christ Washing the Disciples' Feet,Renaissance,Renaissance,0.3335878551006317,True
+122,46574,Woman with a Red Zinnia (Revery),Impressionist,Impressionist,0.9256435036659241,True
+123,157395,View of Dordrecht from the North,Baroque,Baroque,0.9783913493156433,True
+124,573,Portrait of a Flemish Lady,Baroque,Baroque,0.39310699701309204,True
+125,46598,Achille De Gas in the Uniform of a Cadet,Impressionist,Realist,0.39229616522789,False
+126,460,The Agony in the Garden,Renaissance,Renaissance,0.8420596718788147,True
+127,214117,Basket of Pears and Crabapples,Realist,Realist,0.7730366587638855,True
+128,293,The Madonna of the Carnation,Renaissance,Renaissance,0.8355655074119568,True
+129,33753,Hans Roth [obverse],Renaissance,Naive,0.7254964709281921,False
+130,59881,Possibly William Metcalf,Naive,Renaissance,0.6967002153396606,False
+131,61251,Baby at Play,Realist,Realist,0.7414563298225403,True
+132,59883,Family Group,Naive,Realist,0.5136982798576355,False
+133,46498,Duchess de Fitz-James,Impressionist,Realist,0.38978809118270874,False
+134,50822,A City of Fantasy,Naive,Naive,0.3879501223564148,True
+135,164960,The Stone Breaker,Impressionist,Impressionist,0.8104790449142456,True
+136,1208,Portrait of a Man in a Tall Hat,Baroque,Realist,0.7202909588813782,False
+137,43675,George Dodd,Realist,Realist,0.7352066040039062,True
+138,33246,Portrait of a Man,Baroque,Realist,0.46389544010162354,False
+139,52182,Bon Bock Café,Impressionist,Realist,0.5769714713096619,False
+140,178080,Fair in Brittany,Impressionist,Realist,0.8326757550239563,False
+141,42429,Flax Scutching Bee,Naive,Renaissance,0.4357777237892151,False
+142,43610,Saint Roch Carried to Heaven by Angels,Baroque,Realist,0.2903273403644562,False
+143,46427,Oysters,Impressionist,Baroque,0.9273886680603027,False
+144,32586,"Procession in the Courtyard of the Ducal Palace, Venice",Baroque,Naive,0.5984689593315125,False
+145,80924,The Fortress of Königstein,Baroque,Baroque,0.7122202515602112,True
+146,46637,The Old Musician,Impressionist,Realist,0.3714858293533325,False
+147,42453,Possibly William Sheldon,Naive,Naive,0.8294832706451416,True
+148,43514,The Adoration of the Skulls,Baroque,Baroque,0.514863133430481,True
+149,50824,Portrait of a Woman,Naive,Naive,0.7899655103683472,True
+150,214118,Watermelon and Grapes,Realist,Realist,0.4974857568740845,True
+151,41692,Young Lady in a Tricorn Hat,Baroque,Baroque,0.3722583055496216,True
+152,258,Saint Catherine,Renaissance,Renaissance,0.9976814985275269,True
+153,42509,William Henry Vining,Naive,Baroque,0.5244666934013367,False
+154,178141,Washington before Yorktown,Realist,Baroque,0.7564587593078613,False
+155,1209,Portrait of Rembrandt,Baroque,Baroque,0.6406981348991394,True
+156,118823,Saint John,Baroque,Baroque,0.7383956909179688,True
+157,43,Madonna and Child and the Infant Saint John in a Landscape,Renaissance,Renaissance,0.7006025910377502,True
+158,42923,Sir John Dick,Realist,Realist,0.40736591815948486,True
+159,43713,Aurora,Naive,Naive,0.9754161238670349,True
+160,34152,Charlotte Morton Dexter (Mrs. Andrew Dexter),Realist,Realist,0.3634335696697235,True
+161,436,The Meeting of Saint Anthony and Saint Paul,Renaissance,Naive,0.42467987537384033,False
+162,206072,"Scenes from the Passion of Christ: The Agony in the Garden, the Crucifixion, and the Descent into Limbo [entire triptych]",Renaissance,Renaissance,0.9902946949005127,True
+163,59911,The Burnish Sisters,Naive,Naive,0.9536106586456299,True
+164,59891,Watermelon on a Plate,Naive,Realist,0.5764669179916382,False
+165,90,Saint Ildefonso,Baroque,Renaissance,0.967525064945221,False
+166,28,Saint George and the Dragon,Renaissance,Baroque,0.4824664890766144,False
+167,61377,"Waterloo Bridge, London, at Dusk",Impressionist,Impressionist,0.9579704403877258,True
+168,1170,The Travelers,Baroque,Baroque,0.9743350744247437,True
+169,195647,The Picture from Thibet,Realist,Impressionist,0.8701491951942444,False
+170,45604,Mary Crowninshield Endicott Chamberlain (Mrs. Joseph Chamberlain),Impressionist,Impressionist,0.7492249608039856,True
+171,41685,Elijah Taken Up in a Chariot of Fire,Baroque,Baroque,0.3726275861263275,True
+172,1110,Dr. William Hartigan (?),Realist,Baroque,0.7166572213172913,False
+173,119005,Winter,Baroque,Baroque,0.8357672691345215,True
+174,45956,Mary and Francis Wilcox,Naive,Naive,0.9491332769393921,True
+175,50258,Captain Samuel Chandler,Naive,Naive,0.8135239481925964,True
+176,41674,The Dream of Saint Catherine of Alexandria,Baroque,Renaissance,0.5574516654014587,False
+177,42466,Feeding the Bird,Naive,Naive,0.6420729160308838,True
+178,119019,Poor Artist's Cupboard,Realist,Realist,0.35102128982543945,True
+179,56394,Lady Borlase,Baroque,Baroque,0.6144292950630188,True
+180,45856,Red Jacket,Naive,Naive,0.6963275671005249,True
+181,166465,Richard Mentor Johnson,Realist,Realist,0.7156727910041809,True
+182,42505,Pink Roses,Naive,Naive,0.6005325317382812,True
+183,12131,Bindo Altoviti,Renaissance,Renaissance,0.7579370737075806,True
+184,118827,Saint Mark,Baroque,Baroque,0.6414111852645874,True
+185,66436,Flood at Port-Marly,Impressionist,Impressionist,0.6763524413108826,True
+186,1172,The Bedroom,Baroque,Realist,0.5926527976989746,False
+187,34046,Henri II de Lorraine,Baroque,Renaissance,0.8034809827804565,False
+188,42440,Woman in Red Arrowback Chair,Naive,Naive,0.6699563264846802,True
+189,1201,The Mill,Baroque,Baroque,0.9005411863327026,True
+190,41689,Portrait of a Knight,Renaissance,Renaissance,0.7090885639190674,True
+191,76210,Roses and a Tulip in a Glass Vase,Baroque,Baroque,0.6675457954406738,True
+192,42398,Portrait of a Man,Renaissance,Renaissance,0.9150235056877136,True
+193,46156,Allegorical Portrait of Dante,Renaissance,Naive,0.5571352243423462,False
+194,159064,Saint Luke,Renaissance,Renaissance,0.5553882122039795,True
+195,195829,Indian Girl in White Blanket,Realist,Baroque,0.22977064549922943,False
+196,156252,A Naval Encounter between Dutch and Spanish Warships,Baroque,Realist,0.40094783902168274,False
+197,564,Lawrence Reid Yates,Realist,Realist,0.5536164045333862,True
+198,46632,The Early Scholar,Realist,Realist,0.8479008674621582,True
+199,59895,"Still Life: Fruit, Bird, and Dwarf Pear Tree",Naive,Naive,0.6296138763427734,True
+200,46440,Portrait of a Woman,Realist,Realist,0.574587345123291,True
+201,52156,Beach at Trouville,Impressionist,Impressionist,0.6400792598724365,True
+202,46032,The Hermit,Baroque,Baroque,0.7228202223777771,True
+203,71565,Drawbridge - Long Branch R. R.,Impressionist,Realist,0.5788082480430603,False
+204,1111,Commodore Thomas Macdonough,Realist,Realist,0.7738059163093567,True
+205,52186,Argenteuil,Impressionist,Impressionist,0.44906288385391235,True
+206,1236,Woman Holding a Balance,Baroque,Baroque,0.5977051854133606,True
+207,177789,Thomas Jefferson,Realist,Realist,0.7577465772628784,True
+208,123073,Anna Maria van Schurman,Baroque,Renaissance,0.495927631855011,False
+209,107315,Soldiers Playing Cards and Dice (The Cheats),Baroque,Baroque,0.8477993011474609,True
+210,221,Saint Peter,Renaissance,Renaissance,0.9559817314147949,True
+211,160960,Young Woman in an Interior,Baroque,Realist,0.7153173685073853,False
+212,355,Madonna and Child,Renaissance,Renaissance,0.9191917181015015,True
+213,1116,Ann Calvert Stuart Robinson (Mrs. William Robinson),Realist,Realist,0.49862271547317505,True
+214,43637,"Miss Daggett of New Haven, Connecticut (possibly Amelia Martha)",Naive,Naive,0.7150720357894897,True
+215,59897,Boston Harbor,Naive,Naive,0.9999194145202637,True
+216,42473,Little Girl with Pet Rabbit,Naive,Naive,0.9632236957550049,True
+217,136019,George Moore in the Artist's Garden,Impressionist,Impressionist,0.892859160900116,True
+218,43681,La Grotte de la Loue,Realist,Baroque,0.44812411069869995,False
+219,202761,A Nurse and a Child in an Elegant Foyer,Baroque,Baroque,0.25106319785118103,True
+220,1144,"The Campo di SS. Giovanni e Paolo, Venice",Baroque,Naive,0.5199587941169739,False
+221,214132,Blackberries Spilling from Tin Cup,Realist,Realist,0.6294332146644592,True
+222,177037,Mishap at the Ford,Realist,Baroque,0.959264874458313,False
+223,45888,Madonna and Child with Saints in the Enclosed Garden,Renaissance,Renaissance,0.9714601635932922,True
+224,42464,Brother and Sister,Naive,Naive,0.6386600732803345,True
+225,165221,Ice Scene near a Wooden Observation Tower,Baroque,Baroque,0.9683226346969604,True
+226,59908,Peaceable Kingdom,Naive,Baroque,0.4317395091056824,False
+227,140908,A Quiet Day near Manchester,Realist,Realist,0.6594468355178833,True
+228,214115,Red Cherries,Realist,Realist,0.8627539277076721,True
+229,46435,Joris Vezeleer,Renaissance,Renaissance,0.804332435131073,True
+230,59940,Dr. John Safford and Family,Naive,Renaissance,0.7979282140731812,False
+231,166497,The Trapper's Cabin,Realist,Baroque,0.8326584696769714,False
+232,61375,The Cradle - Camille with the Artist's Son Jean,Impressionist,Impressionist,0.4445066750049591,True
+233,177785,Arsène Carriere,Impressionist,Impressionist,0.5150923728942871,True
+234,33751,A Princess of Saxony,Renaissance,Renaissance,0.6486883163452148,True
+235,46169,"The Presentation and Marriage of the Virgin, and the Annunciation",Renaissance,Renaissance,0.4822668731212616,True
+236,501,Portrait of a Man,Renaissance,Renaissance,0.9426957368850708,True
+237,34162,"Robert Devereux, 2nd Earl of Essex",Baroque,Naive,0.5117853879928589,False
+238,164955,Riders on the Beach at Dieppe,Impressionist,Realist,0.8393266201019287,False
+239,229850,Still Life with a Basket of Peaches and Grapes,Baroque,Realist,0.43199360370635986,False
+240,214130,Study of Apples from Nature,Realist,Realist,0.9022102952003479,True
+241,43517,Girl with a Basket of Fish,Impressionist,Impressionist,0.7559754848480225,True
+242,176783,Scene in the Catskills,Realist,Baroque,0.47092369198799133,False
+243,96999,Miss Beatrice Townsend,Impressionist,Impressionist,0.3648330569267273,True
+244,283,Venus and Cupid in a Landscape,Renaissance,Renaissance,0.4211999475955963,True
+245,52957,Southern Resort Town,Naive,Naive,0.95057213306427,True
+246,26,The Alba Madonna,Renaissance,Renaissance,0.5680416822433472,True
+247,46136,"Cardinal Bandinello Sauli, His Secretary, and Two Geographers",Renaissance,Naive,0.6721840500831604,False
+248,195123,The Truants,Realist,Realist,0.8345654606819153,True
+249,1189,Madonna and Child,Renaissance,Renaissance,0.996268630027771,True
+250,33254,Madonna and Child in a Landscape,Renaissance,Renaissance,0.9111877679824829,True
+251,166443,Lady with a Mask,Realist,Impressionist,0.6276840567588806,False
+252,45864,Twenty-two Houses and a Church,Naive,Naive,0.8732489347457886,True
+253,437,Portrait of a Youth,Renaissance,Renaissance,0.9789831638336182,True
+254,54132,Volendam Street Scene,Realist,Realist,0.45127394795417786,True
+255,46139,Lamentation,Renaissance,Renaissance,0.9956667423248291,True
+256,41604,Nymphs Feeding the Child Jupiter,Baroque,Baroque,0.558491587638855,True
+257,46562,Return of the Terre-Neuvier,Impressionist,Realist,0.6750949621200562,False
+258,41627,Madonna and Child with Saint Anthony Abbot and Saint Sigismund,Renaissance,Renaissance,0.808256208896637,True
+259,195704,Safe Money,Realist,Renaissance,0.3958166837692261,False
+260,133761,The Germans Arrive,Realist,Renaissance,0.5233763456344604,False
+261,41595,"Mary, Queen of Heaven",Renaissance,Renaissance,0.8999042510986328,True
+262,46056,Saint Peter,Baroque,Renaissance,0.6158669590950012,False
+263,65,The Suitor's Visit,Baroque,Baroque,0.5624350309371948,True
